@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#171717" />
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <title>RetroType Beeper Station</title>
+    <meta name="description" content="A retro-futuristic typewriter. Send me a message via the Moto-Fix 3000.">
+    
+    <!-- Open Graph for better sharing on social media -->
+    <meta property="og:title" content="RetroType Beeper Station" />
+    <meta property="og:description" content="I sent you a message on the Moto-Fix 3000. Click to view." />
+    <meta property="og:type" content="website" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=VT323&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'moto-blue': '#1e3a8a', // Deep industrial blue
+              'moto-yellow': '#facc15', // Signal yellow
+              'moto-dark': '#171717',
+              'retro-screen': '#4a5d4a', // Dim green
+              'retro-screen-lit': '#86efac', // Bright lit green
+              'receipt-white': '#fdfbf7', // Thermal paper
+              'receipt-ink': '#2d2d2d',
+            },
+            fontFamily: {
+              mono: ['"Courier Prime"', 'monospace'],
+              digital: ['"VT323"', 'monospace'],
+              sans: ['"Inter"', 'sans-serif'],
+            },
+            boxShadow: {
+              'retro-inset': 'inset 3px 3px 8px rgba(0,0,0,0.6), inset -1px -1px 2px rgba(255,255,255,0.1)',
+              'retro-outset': '3px 3px 0px rgba(0,0,0,0.3), -1px -1px 0px rgba(255,255,255,0.1)',
+              'paper': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
+            },
+            backgroundImage: {
+              'sawtooth': "linear-gradient(45deg, transparent 75%, white 75%), linear-gradient(-45deg, transparent 75%, white 75%)"
+            }
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-stone-900 text-stone-100 overflow-hidden overscroll-none">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
